@@ -1,7 +1,7 @@
-Welcome to the devstack wiki!
+# Welcome to the devstack wiki!
 
-# Following are the core files that are changed.
-##Repo.sh
+## Following are the core files that are changed.
+### Repo.sh
 1. Add repositories to get code for only those services that are required in our project. [line no: 44-48]
 
 ```
@@ -22,7 +22,7 @@ clone_philu ()
 ```
 
 
-3. Add a case to handle our command which will be added later in this document. From this we will call our wrapper function which we creatd above.  [line no: 177-178]
+3. Add a case to handle our command which will be added later in this document. From this we will call our wrapper function which we created above.  [line no: 177-178]
 
 ```
 elif [ "$1" == "clone_philu" ]; then
