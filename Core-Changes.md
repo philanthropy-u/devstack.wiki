@@ -23,5 +23,8 @@ clone_philu ()
 
 
 3. Add a case to handle our command which will be added later in this document. From this we will call our wrapper function which we creatd above.  [line no: 177-178]
-`elif [ "" == "clone_philu" ]; then`
-    `Clone_philu`
+
+```
+elif [ "$1" == "clone_philu" ]; then
+    Clone_philu
+```
