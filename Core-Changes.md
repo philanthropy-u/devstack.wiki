@@ -1,8 +1,9 @@
 Welcome to the devstack wiki!
 
-# ## Following are the core files that are changed.
-## ## Repo.sh
+# Following are the core files that are changed.
+##Repo.sh
 1. Add repositories to get code for only those services that are required in our project. [line no: 44-48]
+
  `repos_philu=(`
     `"https://github.com/philanthropy-u/edx-platform.git"`
     `"https://github.com/philanthropy-u/philu-edx-theme.git"`
