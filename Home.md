@@ -9,12 +9,12 @@ Welcome to PhilanthropyU development!
 Then navigate to devstack `cd devstack`
 * clone repositories
    * `make -f Makefile.philu dev.clone`
-    Now your `Philu` directory should look like this
-    - devstack
-    - edx-platform
-    - NodeBB
-    - nodebb-theme-philu-community
-    - philu-edx-theme
+    Now your `Philu` directory should contain the following direcotries
+      - devstack
+      - edx-platform
+      - NodeBB
+      - nodebb-theme-philu-community
+      - philu-edx-theme
 
 
 
