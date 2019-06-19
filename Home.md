@@ -10,6 +10,9 @@ Then navigate to devstack `cd devstack`
 * clone repositories
    * `make -f Makefile.philu dev.clone`
 this will clone all repositories required for PhilU, stay in touch it might ask for github username and password
+* Provision all services required for PhilU
+   * `make -f Makefile.philu dev.provision.run`
+
  
 
 
