@@ -21,7 +21,7 @@ Then navigate to devstack `cd devstack`
 
 this will clone all repositories required for PhilU, stay in touch it might ask for github username and password
 ## Provision all services required for PhilU
-   * checkout to open-release/ironwood.master branch in `edx-platform`.
+   * checkout to `open-release/ironwood.master` branch in `edx-platform`.
    * `make -f Makefile.philu dev.provision.run` if the command fails with error > ERROR: Couldn't connect to Docker daemon at http+docker://localhost - is it running? then try with `sudo` or if you've tried with sudo try without it for more details [see the discussion on this issue](https://github.com/docker/compose/issues/4181).
 
 
