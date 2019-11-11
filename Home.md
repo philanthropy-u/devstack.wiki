@@ -19,7 +19,7 @@ In-order to set variable permanently refer to this answer on [stackoverflow](htt
 
 5. Execute `git clone git@github.com:philanthropy-u/devstack.git`
 6. Execute `cd devstack`
-7. Execute `git checkout philu.ironwood.2`
+7. Execute `git checkout mabdullahz/philu_docker_setup`
 8. Execute `make dev.clone`. This command will clone all the required repositories in `philu`. Navigate back to `philu` and make sure you have these repositories available there:
     - [edx-platform](https://github.com/philanthropy-u/edx-platform.git)
     - [philu-edx-theme](https://github.com/philanthropy-u/philu-edx-theme.git)
