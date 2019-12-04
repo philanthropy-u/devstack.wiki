@@ -27,7 +27,7 @@ In-order to set variable permanently refer to this answer on [stackoverflow](htt
     - [nodebb-plugin-custom-join](https://github.com/philanthropy-u/nodebb-plugin-custom-join)
     - [nodebb-plugin-s3-uploads](https://github.com/philanthropy-u/nodebb-plugin-s3-uploads)
     - [nodebb-plugin-write-api](https://github.com/NodeBB/nodebb-plugin-write-api)
-    - [nodebb-plugin-session-sharing](https://github.com/julianlam/nodebb-plugin-session-sharing)
+    - [nodebb-plugin-session-sharing](https://github.com/philanthropy-u/nodebb-plugin-session-sharing.git)
     - [nodebb-plugin-philu-badging](https://github.com/philanthropy-u/nodebb-plugin-philu-badging)
     - [NodeBB](https://github.com/philanthropy-u/NodeBB)
 
