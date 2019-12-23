@@ -85,7 +85,7 @@ dependencies = [
 4. Navigate to `philu/devstack`.
 5. Run provision command: `make -f Makefile.philu dev.provision.run`
 6. Move to the next step if the provision runs successfully, otherwise seek immediate help from a colleague. 
-7. Copy the `config.json` file from `philu/devstack` to `philu/NodeBB`.
+7. Ask for the `config.json` file from a colleague and place it in `philu/NodeBB`.
 8. Execute the following commands, maybe in parallel:
     - `make dev.up.lms`
     - `make dev.up.nodebb`
