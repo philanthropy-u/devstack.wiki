@@ -20,23 +20,28 @@ In-order to set variable permanently refer to this answer on [stackoverflow](htt
 5. Execute `git clone git@github.com:philanthropy-u/devstack.git`
 6. Execute `cd devstack`
 7. Execute `git checkout mabdullahz/philu_docker_setup`
-8. Execute `make dev.clone`. This command will clone all the required repositories in `philu`. Navigate back to `philu` and make sure you have these repositories available there:
+8. Execute `make dev.clone`. This command will clone the following repositories in `philu`. Navigate back to `philu` and make sure you have these repositories available there:
     - [edx-platform](https://github.com/philanthropy-u/edx-platform.git)
     - [philu-edx-theme](https://github.com/philanthropy-u/philu-edx-theme.git)
     - [nodebb-theme-philu-community](https://github.com/philanthropy-u/nodebb-theme-philu-community.git)
+    - [NodeBB](https://github.com/philanthropy-u/NodeBB)
+
+> **NOTE**: Please pay attention, while cloning these repositories you might be asked for your github credentials a few times. If any of the repositories is missing, clone it manually inside the `philu` directory.
+
+9. Copy `plugin_clone.sh` and `link_cloned_plugins.sh` from devstack to `philu/NodeBB/plugins/` and execute `plugin_clone.sh`. This will clone the following repositories in `philu/NodeBB/plugins/`:
     - [nodebb-plugin-custom-join](https://github.com/philanthropy-u/nodebb-plugin-custom-join)
     - [nodebb-plugin-s3-uploads](https://github.com/philanthropy-u/nodebb-plugin-s3-uploads)
     - [nodebb-plugin-write-api](https://github.com/NodeBB/nodebb-plugin-write-api)
     - [nodebb-plugin-session-sharing](https://github.com/philanthropy-u/nodebb-plugin-session-sharing.git)
     - [nodebb-plugin-philu-badging](https://github.com/philanthropy-u/nodebb-plugin-philu-badging)
-    - [NodeBB](https://github.com/philanthropy-u/NodeBB)
 
-> **NOTE**: Please pay attention, while cloning these repositories you might be asked for your github credentials a few times. If any of the repositories is missing, clone it manually inside the `philu` directory.
-
-9. Checkout the `**latest release branch**` (_release-v-2.2_ at the time of last edit) in the following repositories:
+10. Checkout the `**latest release branch**` (_release-v-2.2_ at the time of last edit) in the following repositories:
     - `edx-platform`
     - `philu-edx-theme`
     - `nodebb-theme-philu-community`
+
+
+> **NOTE**:If you are unable to checkout to other branches in any of the given repos, please run this command ` git config remote.origin.fetch "+refs/heads/*:refs/remotes/origin/*"`
 
 ### Setting up the directories
 
@@ -60,29 +65,35 @@ This is what your directory structure should look like now:
 |---- `src` <br>
 |-------- `philu-edx-theme` <br>
 
-### Linking NodeBB Theme/Plugins
-1. Navigate to `philu/NodeBB/plugins`
-2. Go to each directory (copy the {directory_name}) one by one and:
-    - Execute `npm link`
-    - Navigate back to `philu/NodeBB`
-    - Execute `npm link {directory_name}`
-    - Execute `./nodebb activate {directory_name}`
-3. Go to step 2.
-
 ### Obtaining Docker Images
 
 > **NOTE**: This step will download a few docker images from `philanthropyudev/philu` docker hub repository and will take a long time depending on your internet speed. 
 
 1. Obtain credentials for the `philanthropyudev/philu` repo on Docker hub from a colleague
 2. Execute `docker login` and provide the obtained username and password from step 1
+
+> **NOTE**: If you get this [error](https://stackoverflow.com/questions/48957195/how-to-fix-docker-got-permission-denied-issue): `Post http://%2Fvar%2Frun%2Fdocker.sock/v1.40/auth: dial unix /var/run/docker.sock: connect: permission denied`, try executing `sudo chmod 666 /var/run/docker.sock`
+
+3. Revert [this](https://github.com/philanthropy-u/edx-platform/pull/1210/files) PR in `philu/edx-platform`. Also, Comment following lines in `edx-platform/lms/djangoapps/commerce/migrations/0001_data__add_ecommerce_service_user.py`
+
+`
+dependencies = [
+  ('onboarding', '0003_historicaluser'),
+]
+`
+
 2. Navigate to `philu/devstack`.
-3. Execute the following commands, maybe in parallel:
+3. Run provision command: `make -f Makefile.philu dev.provision.run`
+4. Move to the next step if the provision runs successfully, otherwise seek immediate help from a colleague. 
+5. Copy the `config.json` file from `philu/devstack` to `philu/NodeBB`.
+5. Execute the following commands, maybe in parallel:
     - `make dev.up.lms`
     - `make dev.up.nodebb`
-4. After the images have been pulled from the repo, docker will make a container out of these images and try to run it. 
-5. Execute `make mongo-shell`
-6. Inside the mongo-shell, execute `./restoredb.sh`, and `exit` out of the shell
-7. Shut down the `nodebb` container (already running as a result of step 3) using `CTRL+C`
-8. Execute `make dev.up.nodebb`
-9. Execute `make dev.up.studio`
-10. Congratulations! You now have the development environment all setup! If you encountered any error, please ask one of your colleague for help.
+6. After the images have been pulled from the repo, docker will make a container out of these images and try to run it. 
+7. Execute `make mongo-shell`
+8. Inside the mongo-shell, execute `./restoredb.sh`, and `exit` out of the shell
+9. Execute `make nodebb-shell`. And inside the shell run the `plugins/link_cloned_plugins.sh`. Exit out of the shell.
+9. Shut down the `nodebb` container (already running as a result of step 3) using `CTRL+C`
+10. Execute `make dev.up.nodebb`
+11. Execute `make dev.up.studio`
+12. Congratulations! You now have the development environment all setup! If you encountered any error, please ask one of your colleague for help.
