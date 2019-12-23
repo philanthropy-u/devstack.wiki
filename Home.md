@@ -82,18 +82,22 @@ dependencies = [
 ]
 `
 
-2. Navigate to `philu/devstack`.
-3. Run provision command: `make -f Makefile.philu dev.provision.run`
-4. Move to the next step if the provision runs successfully, otherwise seek immediate help from a colleague. 
-5. Copy the `config.json` file from `philu/devstack` to `philu/NodeBB`.
-5. Execute the following commands, maybe in parallel:
+4. Navigate to `philu/devstack`.
+5. Run provision command: `make -f Makefile.philu dev.provision.run`
+6. Move to the next step if the provision runs successfully, otherwise seek immediate help from a colleague. 
+7. Copy the `config.json` file from `philu/devstack` to `philu/NodeBB`.
+8. Execute the following commands, maybe in parallel:
     - `make dev.up.lms`
     - `make dev.up.nodebb`
-6. After the images have been pulled from the repo, docker will make a container out of these images and try to run it. 
-7. Execute `make mongo-shell`
-8. Inside the mongo-shell, execute `./restoredb.sh`, and `exit` out of the shell
-9. Execute `make nodebb-shell`. And inside the shell run the `plugins/link_cloned_plugins.sh`. Exit out of the shell.
-9. Shut down the `nodebb` container (already running as a result of step 3) using `CTRL+C`
-10. Execute `make dev.up.nodebb`
-11. Execute `make dev.up.studio`
-12. Congratulations! You now have the development environment all setup! If you encountered any error, please ask one of your colleague for help.
+9. After the images have been pulled from the repo, docker will make a container out of these images and try to run it. 
+10. Execute `make mongo-shell`
+11. Inside the mongo-shell, execute `./restoredb.sh`, and `exit` out of the shell
+12. Execute `make nodebb-shell`. And inside the shell run the `plugins/link_cloned_plugins.sh`. Exit out of the shell.
+13. Shut down the `nodebb` container (already running as a result of step 3) using `CTRL+C`
+14. Execute `make dev.up.nodebb`
+15. Execute `make dev.up.studio`
+16. Find out your machine's IP using `ifconfig` command, and place it inside the `/etc/hosts` file in: your local machine, `lms-shell`, `studio-shell` and `nodebb-shell` in this format:
+
+`XX:XX:XX:XX (your machine IP)  local.philanthropyu.org`
+
+16. Congratulations! You now have the development environment all setup! If you encountered any error, please ask one of your colleague for help.
