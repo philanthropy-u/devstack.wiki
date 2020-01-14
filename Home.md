@@ -96,14 +96,10 @@ dependencies = [
 13. Shut down the `nodebb` container (already running as a result of step 3) using `CTRL+C`
 14. Execute `make dev.up.nodebb`
 15. Execute `make dev.up.studio`
-16. 
+16. Add hosts:
 
-    - **For Ubuntu**: Find out your machine's IP using `ifconfig` command, and place it inside the `/etc/hosts` file in: your local machine, `lms-shell`, `studio-shell` and `nodebb-shell` in this format:
+    1. **For Ubuntu**: Find out your machine's IP using `ifconfig` command, and place it inside the `/etc/hosts` file in: your local machine, `lms-shell`, `studio-shell` and `nodebb-shell` in this format: `XX:XX:XX:XX (your machine IP)  local.philanthropyu.org`
 
-`XX:XX:XX:XX (your machine IP)  local.philanthropyu.org`
-
-    _ **For MAC**: Insert the following in your host machines /etc/hosts file
-
-`127.0.0.1  local.philanthropyu.org`
+    2. **For MAC**: Insert the following in your host machines /etc/hosts file: `127.0.0.1  local.philanthropyu.org`
 
 16. Congratulations! You now have the development environment all setup! If you encountered any error, please ask one of your colleague for help.
