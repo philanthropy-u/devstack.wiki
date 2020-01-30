@@ -15,3 +15,11 @@ Note: if the course-discovery folder is already there then first delete it and t
 
 4: Then `cd devstack` and run `make dev.up.discovery`
 
+5: Run `make discovery-shell`
+6: Run `python -m venv venvs`
+7: Run `pip install -r requirements.txt`
+8: Run `npm install --save-dev  --unsafe-perm node-sass` 
+9: Run `./node_modules/.bin/webpack --config webpack.config.js --watch`
+10: visit `http://0.0.0.0:18381/`
+
+
