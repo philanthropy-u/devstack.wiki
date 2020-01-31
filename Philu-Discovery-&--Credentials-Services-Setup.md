@@ -43,3 +43,16 @@ Note: if the course-discovery folder is already there then first delete it and t
 `git clone https://github.com/edx/credentials.git`
 
 Note: if the credentials folder is already there then first delete it and then run the above command.
+
+4: Then `cd devstack` and run `make dev.up.credentials`
+
+5: Run `make credentials-shell`
+6: Run `python -m venv venvs`
+
+   `source venvs/bin/activate`
+
+7: Run `pip install -r requirements.txt`
+
+8: Run `python manage.py migrate`
+
+9: Run `make dev.up.credentials`
