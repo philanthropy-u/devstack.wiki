@@ -13,6 +13,9 @@
 
 Note: if the course-discovery folder is already there then first delete it and then run the above command.
 
+`git checkout open-release/ironwood.master`
+
+
 4: Then `cd devstack` and run `make dev.up.discovery`
 
 5: Run `make discovery-shell`
@@ -44,6 +47,8 @@ Note: if the course-discovery folder is already there then first delete it and t
 
 Note: if the credentials folder is already there then first delete it and then run the above command.
 
+`git checkout open-release/ironwood.master`
+
 4: Then `cd devstack` and run `make dev.up.credentials`
 
 5: Run `make credentials-shell`
@@ -56,3 +61,12 @@ Note: if the credentials folder is already there then first delete it and then r
 8: Run `python manage.py migrate`
 
 9: Run `make dev.up.credentials`
+
+
+
+# Changes in DevStack:
+1: Go to lms-shell
+
+2: nano ../lms.env.json
+![](https://i.ibb.co/XyXZMSJ/Screen-Shot-2020-02-11-at-4-41-56-PM.png)
+
