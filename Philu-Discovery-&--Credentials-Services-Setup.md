@@ -90,3 +90,8 @@ add this code [here](https://i.ibb.co/KFRD5gW/Screen-Shot-2020-02-12-at-12-10-24
 7: Run Credentials and Go to this URL http://local.philanthropyu.org:18150/admin/ (user: edx , password: edx) and add new site configuration as shown in this [image](https://i.ibb.co/q9pYgjw/screencapture-local-philanthropyu-org-18150-admin-core-siteconfiguration-1-change-2020-02-12-12-20-02.png)
 
 8: Now add new Program certificate configuration as shown in this [image](https://i.ibb.co/MSzQRSQ/screencapture-local-philanthropyu-org-18150-admin-credentials-programcertificate-1-change-2020-02-12-12-21-55.png) 
+
+# For Creating Certificate Manually:
+1: Go to http://local.philanthropyu.org:18150/admin/
+
+2: Fill the values as shown in this [image](https://i.ibb.co/R6StvjW/screencapture-local-philanthropyu-org-18150-admin-credentials-usercredential-1-change-2020-02-12-16-09-34-1.png) 
