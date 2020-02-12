@@ -95,3 +95,5 @@ add this code [here](https://i.ibb.co/KFRD5gW/Screen-Shot-2020-02-12-at-12-10-24
 1: Go to http://local.philanthropyu.org:18150/admin/
 
 2: Fill the values as shown in this [image](https://i.ibb.co/R6StvjW/screencapture-local-philanthropyu-org-18150-admin-credentials-usercredential-1-change-2020-02-12-16-09-34-1.png) 
+
+3: Go to http://local.philanthropyu.org:18150/api-docs/ and click on API /api/v2/credentials/ and click on try out button on response body check the  "certificate_url" key and paste the value on your browser url.
