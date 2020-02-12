@@ -1,68 +1,26 @@
+# Note:
+If you have setup your devstack after "12 Feb 2020" then you don't have to setup the discovery and credentials.
+
 # Discovery Setup:
+1. Clone Edx Discovery code in your project root directory
+`git clone https://github.com/philanthropy-u/course-discovery.git`
 
-1: Open the file name **Makefile** located in devstack folder and Add the below line.
+2. cd devstack and run `./provision-discovery.sh` 
 
-`dev.up.discovery:
-	bash -c 'docker-compose -f docker-compose.yml -f docker-compose-host.yml up -d mysql elasticsearch memcached discovery'`
+3. Run `dev.up.discovery`
 
-2: Run `dev.up.discovery`.
-
-3: Clone Edx Discovery code in your project root directory.
-
-`git clone https://github.com/edx/course-discovery.git`
-
-Note: if the course-discovery folder is already there then first delete it and then run the above command.
-
-`git checkout open-release/ironwood.master`
-
-
-4: Then `cd devstack` and run `make dev.up.discovery`
-
-5: Run `make discovery-shell`
-6: Run `python -m venv venvs`
-
-   `source venvs/bin/activate`
-
-7: Run `pip install -r requirements.txt`
-
-8: Run `python manage.py migrate`
-
-9: Run `npm install --save-dev  --unsafe-perm node-sass`
- 
-10: Run `./node_modules/.bin/webpack --config webpack.config.js --watch`
-11: visit `http://0.0.0.0:18381/`
+4. visit `http://0.0.0.0:18381/`
 
 # Credentials Setup:
 
-1: Open the file name **Makefile** located in devstack folder and Add the below line.
+1. Clone Edx Credentials code in your project root directory
+`git clone https://github.com/philanthropy-u/credentials.git`
 
-`dev.up.credentials:
-	bash -c 'docker-compose -f docker-compose.yml -f docker-compose-host.yml up -d  credentials'`
+2. cd devstack and run `./provision-credentials.sh` 
 
-2: Run `dev.up.credentials`.
+3. Run `dev.up.credentials`
 
-3: Clone Edx Credentials code in your project root directory.
-
-`git clone https://github.com/edx/credentials.git`
-
-Note: if the credentials folder is already there then first delete it and then run the above command.
-
-`git checkout open-release/ironwood.master`
-
-4: Then `cd devstack` and run `make dev.up.credentials`
-
-5: Run `make credentials-shell`
-6: Run `python -m venv venvs`
-
-   `source venvs/bin/activate`
-
-7: Run `pip install -r requirements.txt`
-
-8: Run `python manage.py migrate`
-
-9: Run `make dev.up.credentials`
-
-
+4. visit `http://0.0.0.0:18150/`
 
 # Changes in DevStack:
 1: Go to lms-shell
