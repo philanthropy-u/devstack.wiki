@@ -15,7 +15,18 @@
     - `export OPENEDX_RELEASE=ironwood.master`
     - `export DEVSTACK_WORKSPACE=/path/to/philu` 
 
-In-order to set variable permanently refer to this answer on [stackoverflow](https://askubuntu.com/a/643588). Using this method requires logging in again (or reboot) for the variables to set up. 
+In-order to set variable permanently refer to this answer on [stackoverflow](https://askubuntu.com/a/643588). Using this method might require logging in again (or reboot) for the variables to set up or
+
+* For Mac:
+   
+   * Open Terminal
+   * Run `touch ~/.bash_profile; open ~/.bash_profile`
+   * In TextEdit, add
+      - ```export OPENEDX_RELEASE=ironwood.master```
+      - ```export DEVSTACK_WORKSPACE=/path/to/philu```
+   * Save the .bash_profile file and Quit (Command + Q) Text Edit.
+   * Run source ~/.bash_profile
+
 
 5. Execute `git clone git@github.com:philanthropy-u/devstack.git`
 6. Execute `cd devstack`
@@ -34,14 +45,6 @@ In-order to set variable permanently refer to this answer on [stackoverflow](htt
     - [nodebb-plugin-write-api](https://github.com/NodeBB/nodebb-plugin-write-api)
     - [nodebb-plugin-session-sharing](https://github.com/philanthropy-u/nodebb-plugin-session-sharing.git)
     - [nodebb-plugin-philu-badging](https://github.com/philanthropy-u/nodebb-plugin-philu-badging)
-
-10. Checkout the `**latest release branch**` (_release-v-2.2_ at the time of last edit) in the following repositories:
-    - `edx-platform`
-    - `philu-edx-theme`
-    - `nodebb-theme-philu-community`
-
-
-> **NOTE**:If you are unable to checkout to other branches in any of the given repos, please run this command ` git config remote.origin.fetch "+refs/heads/*:refs/remotes/origin/*"`
 
 ### Setting up the directories
 
@@ -92,7 +95,7 @@ dependencies = [
 9. After the images have been pulled from the repo, docker will make a container out of these images and try to run it. 
 10. Execute `make mongo-shell`
 11. Inside the mongo-shell, execute `./restoredb.sh`, and `exit` out of the shell
-12. Execute `make nodebb-shell`. And inside the shell run the `plugins/link_cloned_plugins.sh`. Exit out of the shell.
+12. Execute `make nodebb-shell`. Inside the shell navigate to `plugins` directory then run command `./link_cloned_plugins.sh`. Exit out of the shell.
 13. Shut down the `nodebb` container (already running as a result of step 3) using `CTRL+C`
 14. Execute `make dev.up.nodebb`
 15. Execute `make dev.up.studio`
