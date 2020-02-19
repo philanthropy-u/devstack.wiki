@@ -12,7 +12,7 @@
 2. Set environment variable `OPENEDX_RELEASE=ironwood.master`
 3. Set environment variable `DEVSTACK_WORKSPACE=/path/to/philu`
 4. You can temporarily set environment variables using:
-    - `export OPENEDX_RELEASE=ironwood.master`
+    - `export OPENEDX_RELEASE=master`
     - `export DEVSTACK_WORKSPACE=/path/to/philu` 
 
 In-order to set variable permanently refer to this answer on [stackoverflow](https://askubuntu.com/a/643588). Using this method might require logging in again (or reboot) for the variables to set up or
@@ -32,10 +32,13 @@ In-order to set variable permanently refer to this answer on [stackoverflow](htt
 6. Execute `cd devstack`
 7. Execute `git checkout mabdullahz/philu_docker_setup`
 8. Execute `make dev.clone`. This command will clone the following repositories in `philu`. Navigate back to `philu` and make sure you have these repositories available there:
+    - [devstack](https://github.com/philanthropy-u/devstack.git)
     - [edx-platform](https://github.com/philanthropy-u/edx-platform.git)
     - [philu-edx-theme](https://github.com/philanthropy-u/philu-edx-theme.git)
     - [nodebb-theme-philu-community](https://github.com/philanthropy-u/nodebb-theme-philu-community.git)
     - [NodeBB](https://github.com/philanthropy-u/NodeBB)
+    - [credentials](https://github.com/philanthropy-u/credentials.git)
+    - [course-discovery](https://github.com/philanthropy-u/course-discovery.git)
 
 > **NOTE**: Please pay attention, while cloning these repositories you might be asked for your github credentials a few times. If any of the repositories is missing, clone it manually inside the `philu` directory.
 
