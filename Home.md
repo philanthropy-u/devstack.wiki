@@ -42,7 +42,9 @@ In-order to set variable permanently refer to this answer on [stackoverflow](htt
 
 > **NOTE**: Please pay attention, while cloning these repositories you might be asked for your github credentials a few times. If any of the repositories is missing, clone it manually inside the `philu` directory.
 
-9. Copy `plugin_clone.sh` and `link_cloned_plugins.sh` from devstack to `philu/NodeBB/plugins/` and execute `plugin_clone.sh`. This will clone the following repositories in `philu/NodeBB/plugins/`:
+9. Starting at `philu`, navigate to `NodeBB` and create a directory `plugins` (`philu/NodeBB/plugins`) inside it.
+
+10. Copy `plugin_clone.sh` and `link_cloned_plugins.sh` from devstack to `philu/NodeBB/plugins/` and execute `plugin_clone.sh`. This will clone the following repositories in `philu/NodeBB/plugins/`:
     - [nodebb-plugin-custom-join](https://github.com/philanthropy-u/nodebb-plugin-custom-join)
     - [nodebb-plugin-s3-uploads](https://github.com/philanthropy-u/nodebb-plugin-s3-uploads)
     - [nodebb-plugin-write-api](https://github.com/NodeBB/nodebb-plugin-write-api)
@@ -51,9 +53,7 @@ In-order to set variable permanently refer to this answer on [stackoverflow](htt
 
 ### Setting up the directories
 
-1. Starting at `philu`, navigate to `NodeBB` and create a directory `plugins` (`philu/NodeBB/plugins`) inside it.
-2. Copy all the cloned repositories in `philu` whose name start with `nodebb-*` to the newly created folder `philu/NodeBB/plugins`
-3. Back at `philu`, make a new directory named `src`, and move `philu-edx-theme` to `philu/src`
+1. Back at `philu`, make a new directory named `src`, and move `philu-edx-theme` to `philu/src`
 
 This is what your directory structure should look like now:
 
