@@ -58,6 +58,8 @@ In-order to set variable permanently refer to this answer on [stackoverflow](htt
 This is what your directory structure should look like now:
 
 | `philu` <br>
+|---- `course-discovery` <br>
+|---- `credentials` <br>
 |---- `devstack` <br>
 |---- `edx-platform` <br>
 |---- `NodeBB` <br>
