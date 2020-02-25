@@ -104,12 +104,12 @@ dependencies = [
 13. Shut down the `nodebb` container (already running as a result of step 3) using `CTRL+C`
 14. Execute `make dev.up.nodebb`
 15. Execute `make dev.up.studio`
-16. Add hosts:
+16. Insert the following in your host machines `/etc/hosts` file: `127.0.0.1  local.philanthropyu.org`
 
-    1. **For Ubuntu**: Find out your machine's IP using `ifconfig` command, and place it inside the `/etc/hosts` file in: your local machine, `lms-shell`, `studio-shell` and `nodebb-shell` in this format: `XX:XX:XX:XX (your machine IP)  local.philanthropyu.org`
+17. Make sure that the IP in lms, cms, and nodebb `extra_hosts` inside the `philu/devstack/docker-compose.yml` matches the result of this command
 
-    2. **For MAC**: Insert the following in your host machines /etc/hosts file: `127.0.0.1  local.philanthropyu.org`
+ `docker network inspect -f '{{with index .IPAM.Config 0}} {{json .Gateway}} {{end}}' devstack_default | tr -d '"'`
 
-17. Make sure that the IP in lms, cms, and nodebb `extra_hosts` inside the `philu/devstack/docker-compose.yml` matches the result of this command `docker network inspect --format='{{with index .IPAM.Config 0}} {{json .Gateway}} {{end}}' devstack_default) | tr -d '"'`. If it does not match, update the IP values against each of the `extra_hosts`
+If it does not match, update the IP values against each of the `extra_hosts`
 
 18. Congratulations! You now have the development environment all setup! If you encountered any error, please ask one of your colleague for help.
