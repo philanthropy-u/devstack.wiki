@@ -110,4 +110,6 @@ dependencies = [
 
     2. **For MAC**: Insert the following in your host machines /etc/hosts file: `127.0.0.1  local.philanthropyu.org`
 
-16. Congratulations! You now have the development environment all setup! If you encountered any error, please ask one of your colleague for help.
+17. Make sure that the IP in lms, cms, and nodebb `extra_hosts` inside the `philu/devstack/docker-compose.yml` matches the result of this command `docker network inspect --format='{{with index .IPAM.Config 0}} {{json .Gateway}} {{end}}' devstack_default) | tr -d '"'`. If it does not match, update the IP values against each of the `extra_hosts`
+
+18. Congratulations! You now have the development environment all setup! If you encountered any error, please ask one of your colleague for help.
