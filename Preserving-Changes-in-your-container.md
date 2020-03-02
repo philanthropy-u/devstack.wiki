@@ -8,7 +8,7 @@ Let's take an example of the `edx.devstack.lms` container. Assume the you change
 4. Execute `docker images`. Here you should be able to see an image with repository `philanthropyudev/philu` and tag `edxapp`
 5. Execute `docker ps`.
 6. Find the container `edx.devstack.lms` and copy its `CONTAINER ID` and `IMAGE` properties.
-7. Execute `docker commit <CONTAINER ID> <IMAGE>`.
+7. Execute `docker commit -m="YOUR COMMIT MESSAGE" <CONTAINER ID> <IMAGE>`.
 8. Execute `docker images` again. Notice that the previous image with `edxapp` tag now has the `<none>` tag. And there is an image on the top of the list with repository `philanthropyudev/philu` and tag `edxapp`.
 
 You changes are now a part of the image that will be used to create the container. Now its time to recreate the container.
