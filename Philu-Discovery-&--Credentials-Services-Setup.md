@@ -12,7 +12,7 @@ If you have setup your devstack after "12 Feb 2020" then you don't have to setup
 
 2. cd devstack and run `./provision-discovery.sh` 
 
-3. Run `dev.up.discovery`
+3. Run `dev.up.discovery` (get a latest pull of devstack)
 
 4. visit `http://local.philanthropyu.org:18381/`
 
@@ -23,7 +23,7 @@ If you have setup your devstack after "12 Feb 2020" then you don't have to setup
 
 2. cd devstack and run `./provision-credentials.sh` 
 
-3. Run `dev.up.credentials`
+3. Run `dev.up.credentials` (get a latest pull of devstack)
 
 4. visit `http://local.philanthropyu.org:18150/`
 
