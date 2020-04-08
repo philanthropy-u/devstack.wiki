@@ -113,3 +113,9 @@ dependencies = [
 If it does not match, update the IP values against each of the `extra_hosts`
 
 18. Congratulations! You now have the development environment all setup! If you encountered any error, please ask one of your colleague for help.
+
+***
+
+### PyCharm Integration
+
+Follow [this](https://github.com/edx/devstack/blob/master/docs/pycharm_integration.rst#setup-django-support) link for PyCharm Integration
