@@ -89,6 +89,9 @@ dependencies = [
 ]
 `
 
+3A. Replace `('student', '0019_auto_20181221_0540')` to `('student', '0017_auto_20171219_0925')` in `edx-platform/common/djangoapps/student/migrations/0020_auto_20200618_0157.py`
+
+
 4. Navigate to `philu/devstack`.
 5. Run provision command: `make -f Makefile dev.provision.run`
 6. Move to the next step if the provision runs successfully, otherwise seek immediate help from a colleague. 
