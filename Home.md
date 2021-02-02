@@ -12,7 +12,7 @@
 2. Set environment variable `OPENEDX_RELEASE=ironwood.master`
 3. Set environment variable `DEVSTACK_WORKSPACE=/path/to/philu`
 4. You can temporarily set environment variables using:
-    - `export OPENEDX_RELEASE=master`
+    - `export OPENEDX_RELEASE=ironwood.master`
     - `export DEVSTACK_WORKSPACE=/path/to/philu` 
 
 In-order to set variable permanently refer to this answer on [stackoverflow](https://askubuntu.com/a/643588). Using this method might require logging in again (or reboot) for the variables to set up or
