@@ -16,6 +16,13 @@ If you have setup your devstack after "12 Feb 2020" then you don't have to setup
 
 4. visit `http://local.philanthropyu.org:18381/`
 
+5. If you see this error `Error reading /edx/app/discovery/discovery/webpack-stats.json. Are you sure webpack has generated the file and the path is correct?`
+* Goto discovery shell and hit `make static.dev`.
+* If you get the error `Module build failed: Error: Cannot find module 'node-sass'`, hit `npm install --save-dev  --unsafe-perm node-sass` and repeat step 1
+
+
+
+
 # Credentials Setup:
 
 1. Clone Edx Credentials code in your project root directory
