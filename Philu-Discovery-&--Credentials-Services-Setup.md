@@ -55,3 +55,26 @@ If you have setup your devstack after "12 Feb 2020" then you don't have to setup
 2: Fill the values as shown in this [image](https://i.ibb.co/R6StvjW/screencapture-local-philanthropyu-org-18150-admin-credentials-usercredential-1-change-2020-02-12-16-09-34-1.png) 
 
 3: Go to http://local.philanthropyu.org:18150/api-docs/ and click on API /api/v2/credentials/ and click on try out button on response body check the  "certificate_url" key and paste the value on your browser url.
+
+# Errors and solution:
+
+```
+ConnectionError at /admin/credentials/programcertificate/add/
+HTTPConnectionPool(host='local.philanthropyu.org', port=18381): Max retries exceeded with url: /api/v1/programs/376c8f16-7807-4562-af76-e45430130e96/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7fb34f7d60b8>: Failed to establish a new connection: [Errno 111] Connection refused',))
+```
+
+Steps to solution:
+
+Make sure that the IP of extra_hosts in lms, cms, and nodebb, discovery & credentials inside the `philu/devstack/docker-compose.yml` matches the result of this command
+
+```
+docker network inspect -f '{{with index .IPAM.Config 0}} {{json .Gateway}} {{end}}' devstack_default | tr -d '"'
+```
+
+extra_hosts will look like
+
+```
+    extra_hosts:
+      - local.philanthropyu.org:*.*.*.*
+```
+
