@@ -76,7 +76,7 @@ ConnectionError at /admin/credentials/programcertificate/add/
 HTTPConnectionPool(host='local.philanthropyu.org', port=18381): Max retries exceeded with url: /api/v1/programs/376c8f16-7807-4562-af76-e45430130e96/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7fb34f7d60b8>: Failed to establish a new connection: [Errno 111] Connection refused',))
 ```
 
-Steps to solution:
+**Steps to solution:**
 
 Make sure that the IP of extra_hosts in lms, cms, and nodebb, discovery & credentials inside the `philu/devstack/docker-compose.yml` matches the result of this command
 
