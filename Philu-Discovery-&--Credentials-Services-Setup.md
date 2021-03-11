@@ -57,6 +57,7 @@ If you have setup your devstack after "12 Feb 2020" then you don't have to setup
 3: Go to http://local.philanthropyu.org:18150/api-docs/ and click on API /api/v2/credentials/ and click on try out button on response body check the  "certificate_url" key and paste the value on your browser url.
 
 # Errors and solution:
+**Error 1**
 
 ```
 ConnectionError at /admin/credentials/programcertificate/add/
@@ -78,3 +79,4 @@ extra_hosts will look like
       - local.philanthropyu.org:*.*.*.*
 ```
 
+**Error 2**
