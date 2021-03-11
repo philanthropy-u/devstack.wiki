@@ -44,7 +44,8 @@ If you have setup your devstack after "12 Feb 2020" then you don't have to setup
 
 3. Run Discovery and Go to this URL http://local.philanthropyu.org:18381/admin (user: edx , password: edx) and add new Partner or edit it if its already exists. add values as shown in this [image](https://i.ibb.co/HHHFxtp/screencapture-local-philanthropyu-org-18381-admin-core-partner-1-change-2020-02-12-12-14-50.png)
 
-4. Run Credentials and Go to this URL http://local.philanthropyu.org:18150/admin/ (user: edx , password: edx) and add new site configuration as shown in this [image](https://i.ibb.co/q9pYgjw/screencapture-local-philanthropyu-org-18150-admin-core-siteconfiguration-1-change-2020-02-12-12-20-02.png)
+4. Run Credentials and Go to this URL http://local.philanthropyu.org:18150/admin/ (user: edx , password: edx) and add new site configuration as shown in this [image](https://i.ibb.co/8KvvtXD/screencapture-local-philanthropyu-org-18150-admin-core-siteconfiguration-1-change-2020-02-12-12-20-0.png)
+* If you get webpack error, when viewing user credentials (certificate). Goto credentials shell and run `make static`
 
 5. Now add new Program certificate configuration as shown in this [image](https://i.ibb.co/MSzQRSQ/screencapture-local-philanthropyu-org-18150-admin-credentials-programcertificate-1-change-2020-02-12-12-21-55.png) 
 
