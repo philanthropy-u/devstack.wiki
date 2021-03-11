@@ -3,8 +3,9 @@
 If you have setup your devstack after "12 Feb 2020" then you don't have to setup the discovery and credentials.
 
 # Pull the New Docker Image:
- To make sure you have latest docker image
- `docker pull philanthropyudev/philu:edxapp`
+ To make sure you have the latest docker image `docker pull philanthropyudev/philu:edxapp`
+
+**Note:** Your local commits on docker will be lost, when you will pull 
 
 # Discovery Setup:
 1. Clone Edx Discovery code in your project root directory
