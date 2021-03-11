@@ -58,10 +58,14 @@ If you have setup your devstack after "12 Feb 2020" then you don't have to setup
 
 # LMS admin
 
-1. Got to http://localhost:18000/admin/auth/user/ and search user `discovery_worker` and edit it
+1. Got to http://localhost:18000/adminSetup clients/auth/user/ and search user `discovery_worker` and edit it
 2. Goto Groups section and select `API Access Request Approvers`
-3. Repeat same steps for `credentials_worker`
+3. Repeat the first two steps for `credentials_worker`
 
+Setup clients:
+
+1. Setup client for credentials_worker as shown in [image](https://i.ibb.co/ZHSmrMM/Screenshot-2021-03-11-at-5-02-31-PM.png)
+2. Setup client for discovery_worker as shown in [image](https://i.ibb.co/882zgJm/Screenshot-2021-03-11-at-5-02-50-PM.png)
 
 # Errors and solution:
 **Error 1**
