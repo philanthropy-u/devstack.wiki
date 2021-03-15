@@ -59,7 +59,7 @@ If you have setup your devstack after "12 Feb 2020" then you don't have to setup
 
 # LMS admin
 
-1. Got to http://localhost:18000/adminSetup clients/auth/user/ and search user `discovery_worker` and edit it
+1. Got to [admin-site](http://local.philanthropyu.org:18000/admin/auth/user/) and search user `discovery_worker` and edit it
 2. Goto Groups section and select `API Access Request Approvers`
 3. Repeat the first two steps for `credentials_worker`
 
